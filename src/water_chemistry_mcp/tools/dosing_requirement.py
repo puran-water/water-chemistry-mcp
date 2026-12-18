@@ -20,7 +20,7 @@ logger = logging.getLogger(__name__)
 #: Doublings of an absent ``max_dose``'s first top before the search refuses, one PHREEQC run each (2**10 times the
 #: water's own alkalinity scale).
 BRACKET_DOUBLINGS = 10
-#: Lane c187 (c179 G8): the 10 mmol/L default top refused a ZLR bleed needing about 71 meq/L of HCl.
+#: The 10 mmol/L default top refused a high-alkalinity bleed needing about 71 meq/L of HCl.
 DOSE_BRACKET_RULE = (
     "reagent.max_dose, where given, is the search's top. Absent, the first top is the water's alkalinity at the "
     "search's bottom (PHREEQC Alk, eq/kgw, times the solution's water mass) plus, for a pH target, the free strong acid "

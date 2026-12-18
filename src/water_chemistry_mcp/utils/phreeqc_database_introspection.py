@@ -213,7 +213,7 @@ def element_input_basis(path: str, analyte_names, stated_bases: Optional[Dict[st
 #: The HOUSE input basis, which is the basis a water-analysis LAB reports against
 #: and therefore the basis every project characterisation arrives in. It is
 #: phreeqc.dat's convention, which is why phreeqc.dat is the house default
-#: (ruled by Hersh 2026-09-09). Values are the gram formula weight a mg/L number
+#: (house ruling 2026-09-09). Values are the gram formula weight a mg/L number
 #: is divided by to get moles.
 HOUSE_INPUT_GFW = {
     "Si": 60.0843,        # as SiO2

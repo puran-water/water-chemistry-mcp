@@ -62,7 +62,7 @@ See [known issue details](KNOWN-ISSUES.md), [test results](TEST-RESULTS.md), [co
 
 See LICENSE, NOTICE and THIRD-PARTY-NOTICES for the wrapper and retained upstream material. External dependencies retain their own licenses.
 
-Built by [Puran Water](https://puranwater.com).
+Built on [PHREEQC](https://www.usgs.gov/software/phreeqc-version-3) by the U.S. Geological Survey, through [PhreeqPython](https://github.com/Vitens/phreeqpython) by Vitens. Adapted as an MCP server by [Puran Water](https://puranwater.com).
 
 Historical source-suite snapshot: 32 error, 506 passed. These counts predate the cleaned standalone export; they are not its qualification result. Later repairs covered selected subsets only. See [historical quality scope](HISTORICAL-QUALITY.md).
 

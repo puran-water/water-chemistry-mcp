@@ -78,10 +78,20 @@ async def get_engine_status_tool(input_data: dict) -> dict:
     """
     return get_engine_status()
 mcp.tool(annotations={'title': 'Get Engine Status', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False})(names_its_database(get_engine_status_tool))
+try:
+    from puran_mcp_support.engineering.unit_checks import register
+    from puran_mcp_support.engineering.unit_checks.chemistry import CHECKS
+except ModuleNotFoundError as exc:
+    if 'unit_checks' not in (exc.name or ''):
+        raise
+    CHECKS = ()
+else:
+    register(mcp, CHECKS, wrap=names_its_database)
 from water_chemistry_mcp.utils.database_management import database_manager
 from water_chemistry_mcp.utils.import_helpers import PHREEQPYTHON_AVAILABLE
 
 def main():
+    logger.info('Registered %d tools', 18 + len(CHECKS))
     mcp.run(transport='stdio')
 if __name__ == '__main__':
     main()
